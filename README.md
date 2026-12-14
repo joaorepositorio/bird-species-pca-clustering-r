@@ -34,7 +34,7 @@ These enrichments are used as passive variables to describe the clusters.
 
 ## How to run
 
-Open `bird_species_analysis.R` in RStudio, with the CSV in the same folder, and run it from top to bottom. The BIRDBASE file is downloaded automatically.
+Open `bird-species-pca-clustering-r/bird_species_analysis.R` in RStudio, set the working directory to `bird-species-pca-clustering-r`, and run the script from top to bottom. The BIRDBASE file is downloaded automatically.
 Main packages: `psych`, `cluster`, `corrplot`, `dplyr`, `rvest`, `readxl`, `auk`.
 
 > Code comments are in Portuguese.
